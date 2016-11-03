@@ -3,33 +3,33 @@ Draws the curve of a function over an interval.
 	SVGraph_LinePlot(FunX, FunY [, Colour, Resolution, Axis, Optimize])
 
 ## Parameters
-### FunX
-A string representing the part of the function that defines its x coordinates. It can be any valid JavaScript that evaluates to a number, the values, from the range that's being plotted over, can be accessed through the JS variable _**x**_.
+#### FunX
+> A string representing the part of the function that defines its x coordinates. It can be any valid JavaScript that evaluates to a number, the values, from the range that's being plotted over, can be accessed through the JS variable _**x**_.
 
-To make a "standard" function, i.e. _f(x) = y_, set this parameter to "_**x**_".
+> To make a "standard" function, i.e. _f(x) = y_, set this parameter to "_**x**_".
 
-### FunY
-A string representing the part of the function that defines its y coordinates. It can be any valid JavaScript that evaluates to a number, the values, from the range that's being plotted over, can be accessed through the JS variable _**x**_.
+#### FunY
+> A string representing the part of the function that defines its y coordinates. It can be any valid JavaScript that evaluates to a number, the values, from the range that's being plotted over, can be accessed through the JS variable _**x**_.
 
-### Colour
-The colour of the curve, supports HTML [Color Names](http://www.w3schools.com/cssref/css_colors.asp) or [Color Values](http://www.w3schools.com/cssref/css_colors_legal.asp). e.g. "lightgrey" or "#FF00FF".
+#### Colour
+> The colour of the curve, supports HTML [Color Names](http://www.w3schools.com/cssref/css_colors.asp) or [Color Values](http://www.w3schools.com/cssref/css_colors_legal.asp). e.g. "lightgrey" or "#FF00FF".
 
-### Resolution
-The number of equally spaced values from the range for which the function will be evaluated.
+#### Resolution
+> The number of equally spaced values from the range for which the function will be evaluated.
 
-### Axis
-A string representing which axis/range to plot over.
+#### Axis
+> A string representing which axis/range to plot over.
 
-To plot over the x-axis set this parameter to "x", for the y-axis use "y".
+> To plot over the x-axis set this parameter to "x", for the y-axis use "y".
 
-Alternatively to plot over an arbitrary range, set this parameter to a string in the format "[_min_,_max_]" where _min_ and _max_ are numbers.
+> Alternatively to plot over an arbitrary range, set this parameter to a string in the format "[_min_,_max_]" where _min_ and _max_ are numbers.
 
-Note: only the part of the function within the x and y-axis will be plotted.
+> Note: only the part of the function within the x and y-axis will be plotted.
 
-### Optimize
-A boolean indicating whether or not to perform extremum and edge conservation.
+#### Optimize
+> A boolean indicating whether or not to perform extremum and edge conservation.
 
-Note: this results in additional computation, but may look nicer.
+> Note: this results in additional computation, but may look nicer.
 
 ## Remarks
 Extremum and edge conservation is done by detecting local maxima, minima and areas in which the function is undefined or outside the x and y-axis, in these areas the resolution is increased by a factor of 10.
