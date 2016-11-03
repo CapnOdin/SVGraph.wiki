@@ -12,7 +12,7 @@ To make a "standard" function, i.e. _f(x) = y_, set this parameter to "_**x**_".
 A string representing the part of the function that defines its y coordinates. It can be any valid JavaScript that evaluates to a number, the values, from the range that's being plotted over, can be accessed through the JS variable _**x**_.
 
 ### Colour
-The colour of the curve, supports HTML [Color Names](http://www.w3schools.com/cssref/css_colors.asp) or [Color Values](http://www.w3schools.com/cssref/css_colors_legal.asp). e.g. "lightgrey" or "#FF00FF"..
+The colour of the curve, supports HTML [Color Names](http://www.w3schools.com/cssref/css_colors.asp) or [Color Values](http://www.w3schools.com/cssref/css_colors_legal.asp). e.g. "lightgrey" or "#FF00FF".
 
 ### Resolution
 The number of equally spaced values from the range for which the function will be evaluated.
@@ -38,25 +38,25 @@ Extremum and edge conservation is done by detecting local maxima, minima and are
 	; Plot along the x-axis
 	SVGraph_Chart(width := 700, height := 365, margin := 40)
 	SVGraph_SetAxes(xmin := -10, xmax := 10, ymin := -1, ymax := 1)
-	SVGraph_LinePlot("x", "Math.sin(x)",						"#0000FF", 200)
-	SVGraph_LinePlot("x", "Math.pow(x, 2) / 100 + 0.1",				"#FF0000", 200)
-	SVGraph_LinePlot("x", "Math.pow(x, 3) / 100 + Math.pow(x, 2) / 100 + x / 100",	"#00FF00", 200)
+	SVGraph_LinePlot("x", "Math.sin(x)",                                           "#0000FF", 200)
+	SVGraph_LinePlot("x", "Math.pow(x, 2) / 100 + 0.1",                            "#FF0000", 200)
+	SVGraph_LinePlot("x", "Math.pow(x, 3) / 100 + Math.pow(x, 2) / 100 + x / 100", "#00FF00", 200)
 ![Plot along the x-axis](http://i.imgur.com/I2LXUb9.png)
 
 	; Plot along the y-axis
 	SVGraph_Chart(width := 365, height := 700, margin := 40)
 	SVGraph_SetAxes(xmin := -1, xmax := 1, ymin := -10, ymax := 10)
-	SVGraph_LinePlot("Math.sin(x)",							"x", "#0000FF", 200, "y")
-	SVGraph_LinePlot("Math.pow(x, 2) / 100 + 0.1",					"x", "#FF0000", 200, "y")
-	SVGraph_LinePlot("Math.pow(x, 3) / 100 + Math.pow(x, 2) / 100 + x / 100",	"x", "#00FF00", 200, "y")
+	SVGraph_LinePlot("Math.sin(x)",                                           "x", "#0000FF", 200, "y")
+	SVGraph_LinePlot("Math.pow(x, 2) / 100 + 0.1",                            "x", "#FF0000", 200, "y")
+	SVGraph_LinePlot("Math.pow(x, 3) / 100 + Math.pow(x, 2) / 100 + x / 100", "x", "#00FF00", 200, "y")
 ![Plot along the y-axis](http://i.imgur.com/UBqyRPV.png)
 
 	; Plot over the range [-5, 5]
 	SVGraph_Chart(width := 700, height := 365, margin := 40)
 	SVGraph_SetAxes(xmin := -10, xmax := 10, ymin := -1, ymax := 1)
-	SVGraph_LinePlot("x", "Math.sin(x)",						"#0000FF", 200, "[-5, 5]")
-	SVGraph_LinePlot("x", "Math.pow(x, 2) / 100 + 0.1",				"#FF0000", 200, "[-5, 5]")
-	SVGraph_LinePlot("x", "Math.pow(x, 3) / 100 + Math.pow(x, 2) / 100 + x / 100",	"#00FF00", 200, "[-5, 5]")
+	SVGraph_LinePlot("x", "Math.sin(x)",                                           "#0000FF", 200, "[-5, 5]")
+	SVGraph_LinePlot("x", "Math.pow(x, 2) / 100 + 0.1",                            "#FF0000", 200, "[-5, 5]")
+	SVGraph_LinePlot("x", "Math.pow(x, 3) / 100 + Math.pow(x, 2) / 100 + x / 100", "#00FF00", 200, "[-5, 5]")
 ![Plot over the range [-5, 5]](http://i.imgur.com/YoFWr4x.png)
 
 	; Plot of the Unit Circle
