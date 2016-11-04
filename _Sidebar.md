@@ -1,9 +1,15 @@
-Hej
+#### Start Up:
+* [[SVGraph_Attach()]]
+* [[SVGraph_Start()]]
+* [[SVGraph_Chart()]]
 
-Hej
+#### Sys:
+* [[SVGraph_UpdateChart()]]
 
-Nej
+#### Axes and Grid:
+* [[SVGraph_SetAxes()]]
+* [[SVGraph_SetGrid()]]
+* [[SVGraph_SetLables()]]
 
-Med
-
-Dig
+#### Plotting:
+* [[SVGraph_LinePlot()]]
