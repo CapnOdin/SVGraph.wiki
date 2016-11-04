@@ -5,6 +5,10 @@
 
 #### Sys:
 * [[SVGraph_UpdateChart()]]
+* [[SVGraph_RemovePath()]]
+* [[SVGraph_SaveSVG()]]
+* [[SVGraph_ShowGrid()]]
+* [[SVGraph_ShowScrollbar()]]
 
 #### Axes and Grid:
 * [[SVGraph_SetAxes()]]
@@ -13,3 +17,7 @@
 
 #### Plotting:
 * [[SVGraph_LinePlot()]]
+* [[SVGraph_ScatterPlot()]]
+
+#### Miscallenious:
+* [[SVGraph_Group()]]
