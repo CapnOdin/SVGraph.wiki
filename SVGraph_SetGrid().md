@@ -41,7 +41,8 @@ Sets Ticks and Grid.
 Ticks will always have grid lines.
 
 ## Example
-	; Sets the grid lines along the x-axis to be red and to have one grid line between each pair of ticks
+	; Sets the grid lines along the x-axis to be red
+	; and to have one grid line between each pair of ticks
 	Gui, Add, ActiveX, vIE, Shell.Explorer
 	SVGraph_Attach(IE)
 	SVGraph_Start()
