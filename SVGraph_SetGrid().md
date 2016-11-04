@@ -33,7 +33,7 @@ Sets Ticks and Grid.
 > * *"0"*: !["0"](http://i.imgur.com/xDBwZUQ.png)
 * *"5"*: !["5"](http://i.imgur.com/9CM0kEH.png)
 * *"5,1"*: !["5,1"](http://i.imgur.com/WeDySNb.png)
-* *"5,1,5"*: !["5,1,5"](http://i.imgur.com/76KK7gb.png)
+* *"5,1,5"*: !["5,1,5"](http://i.imgur.com/8OtmaFC.png)
 
 > Note: If left blank the value will remain unchanged.
 
