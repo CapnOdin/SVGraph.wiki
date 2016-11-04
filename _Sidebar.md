@@ -3,10 +3,9 @@
 * [[SVGraph_Start()]]
 * [[SVGraph_Chart()]]
 
-#### Sys:
+#### Maintenance:
 * [[SVGraph_UpdateChart()]]
 * [[SVGraph_RemovePath()]]
-* [[SVGraph_SaveSVG()]]
 * [[SVGraph_ShowGrid()]]
 * [[SVGraph_ShowScrollbar()]]
 
@@ -20,4 +19,6 @@
 * [[SVGraph_ScatterPlot()]]
 
 #### Miscallenious:
+* [[SVGraph_SaveSVG()]]
+* [[SVGraph_FormatXML()]]
 * [[SVGraph_Group()]]
