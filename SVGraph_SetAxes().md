@@ -41,7 +41,7 @@ The axes will intersect in the middle if not for the above or if the parameter B
 	SVGraph_Chart(700, 365, 40)
 	SVGraph_SetAxes(-10, 10, -1, 1)
 	SVGraph_LinePlot("x", "Math.sin(x)", "#0000FF", 200)
-![Plot Sinus Normal](http://i.imgur.com/fgtUrSU.png)
+![Plot Sinus Normal](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/Sin Normal.png)
 
 	; Turn the above plot on its head
 	Gui, Add, ActiveX, vIE, Shell.Explorer
@@ -50,7 +50,7 @@ The axes will intersect in the middle if not for the above or if the parameter B
 	SVGraph_Chart(700, 365, 40)
 	SVGraph_SetAxes(-10, 10, 1, -1)
 	SVGraph_LinePlot("x", "Math.sin(x)", "#0000FF", 200)
-![Plot Sinus On Head](http://i.imgur.com/wgeZvqv.png)
+![Plot Sinus On Head](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/Sin On Head.png)
 
 	; Mirror the first plot
 	Gui, Add, ActiveX, vIE, Shell.Explorer
@@ -59,4 +59,4 @@ The axes will intersect in the middle if not for the above or if the parameter B
 	SVGraph_Chart(700, 365, 40)
 	SVGraph_SetAxes(10, -10, -1, 1)
 	SVGraph_LinePlot("x", "Math.sin(x)", "#0000FF", 200)
-![Plot Sinus Mirrored](http://i.imgur.com/fhe9WJL.png)
+![Plot Sinus Mirrored](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/Sin Mirrored.png)
