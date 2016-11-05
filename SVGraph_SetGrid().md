@@ -30,10 +30,10 @@ Sets Ticks and Grid.
 #### DashArray
 > A comma separated string that determines the look of the grid lines. 
 
-> * *"0"*: !["0"](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/DashArray%20-%200.png)
-* *"5"*: !["5"](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/DashArray%20-%205.png)
-* *"5,1"*: !["5,1"](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/DashArray%20-%205%2C1.png)
-* *"5,1,5"*: !["5,1,5"](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/DashArray%20-%205%2C1%2C5.png)
+> * *"0"*: !["0"](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/DashArray - 0.png)
+* *"5"*: !["5"](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/DashArray - 5.png)
+* *"5,1"*: !["5,1"](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/DashArray - 5,1.png)
+* *"5,1,5"*: !["5,1,5"](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/DashArray - 5,1,5.png)
 
 > Note: If left blank the value will remain unchanged.
 
