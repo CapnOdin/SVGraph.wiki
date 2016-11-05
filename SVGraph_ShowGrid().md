@@ -4,7 +4,7 @@ Sets the visibility of the grid.
 
 ## Parameters
 #### Bool
-> A boolean determinig the visibility of the grid.
+> A boolean determining the visibility of the grid.
 
 > To make the grid visible set this parameter to True.
 
