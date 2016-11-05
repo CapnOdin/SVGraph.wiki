@@ -30,10 +30,10 @@ Sets Ticks and Grid.
 #### DashArray
 > A comma separated string that determines the look of the grid lines. 
 
-> * *"0"*: !["0"](http://i.imgur.com/xDBwZUQ.png)
-* *"5"*: !["5"](http://i.imgur.com/9CM0kEH.png)
-* *"5,1"*: !["5,1"](http://i.imgur.com/WeDySNb.png)
-* *"5,1,5"*: !["5,1,5"](http://i.imgur.com/8OtmaFC.png)
+> * *"0"*: !["0"](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/DashArray%20-%200.png)
+* *"5"*: !["5"](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/DashArray%20-%205.png)
+* *"5,1"*: !["5,1"](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/DashArray%20-%205%2C1.png)
+* *"5,1,5"*: !["5,1,5"](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/DashArray%20-%205%2C1%2C5.png)
 
 > Note: If left blank the value will remain unchanged.
 
@@ -49,4 +49,4 @@ Ticks will always have grid lines.
 	SVGraph_Chart(700, 365, 40)
 	SVGraph_SetAxes(-10, 10, -1, 1)
 	SVGraph_SetGrid("x", , 1, "#FF0000")
-![Grid](http://i.imgur.com/pH9bVJh.png)
+![Grid](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/Grid.png)
