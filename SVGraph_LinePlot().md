@@ -41,7 +41,7 @@ Extremum and edge conservation is done by detecting local maxima, minima and are
 	SVGraph_LinePlot("x", "Math.sin(x)",                                           "#0000FF", 200)
 	SVGraph_LinePlot("x", "Math.pow(x, 2) / 100 + 0.1",                            "#FF0000", 200)
 	SVGraph_LinePlot("x", "Math.pow(x, 3) / 100 + Math.pow(x, 2) / 100 + x / 100", "#00FF00", 200)
-![Plot along the x-axis](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/Example%20Plot%20x.png)
+![Plot along the x-axis](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/Example Plot x.png)
 
 	; Plot along the y-axis
 	SVGraph_Chart(width := 365, height := 700, margin := 40)
@@ -49,7 +49,7 @@ Extremum and edge conservation is done by detecting local maxima, minima and are
 	SVGraph_LinePlot("Math.sin(x)",                                           "x", "#0000FF", 200, "y")
 	SVGraph_LinePlot("Math.pow(x, 2) / 100 + 0.1",                            "x", "#FF0000", 200, "y")
 	SVGraph_LinePlot("Math.pow(x, 3) / 100 + Math.pow(x, 2) / 100 + x / 100", "x", "#00FF00", 200, "y")
-![Plot along the y-axis](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/Example%20Plot%20y.png)
+![Plot along the y-axis](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/Example Plot y.png)
 
 	; Plot over the range [-5, 5]
 	SVGraph_Chart(width := 700, height := 365, margin := 40)
@@ -57,10 +57,10 @@ Extremum and edge conservation is done by detecting local maxima, minima and are
 	SVGraph_LinePlot("x", "Math.sin(x)",                                           "#0000FF", 200, "[-5, 5]")
 	SVGraph_LinePlot("x", "Math.pow(x, 2) / 100 + 0.1",                            "#FF0000", 200, "[-5, 5]")
 	SVGraph_LinePlot("x", "Math.pow(x, 3) / 100 + Math.pow(x, 2) / 100 + x / 100", "#00FF00", 200, "[-5, 5]")
-![Plot over the range [-5, 5]](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/Example%20Plot%205.png)
+![Plot over the range [-5, 5]](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/Example Plot 5.png)
 
 	; Plot of the Unit Circle
 	SVGraph_Chart(width := 365, height := 365, margin := 40)
 	SVGraph_SetAxes(xmin := -1, xmax := 1, ymin := -1, ymax := 1)
 	SVGraph_LinePlot("Math.cos(x)", "Math.sin(x)", "#0000FF", 200, "[-5,5]", False)
-![Plot of the Unit Circle](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/Example%20Plot%20c.png)
+![Plot of the Unit Circle](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/Example Plot c.png)
