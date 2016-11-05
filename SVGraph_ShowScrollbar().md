@@ -3,7 +3,7 @@ Controls the presence of the scrollbar.
 	SVGraph_ShowScrollbar(Bool)
 
 ## Parameters
-#### Par Name
+#### Bool
 > A boolean determining the presence of the scrollbar.
 
 > To include the scrollbar set this parameter to True.
