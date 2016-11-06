@@ -1,7 +1,7 @@
 Sets and retrieves the IE object that all SVGraph functions manipulates.
-
-	SVGraph_Attach([ActiveX])
-
+```AHK
+SVGraph_Attach([ActiveX])
+```
 ## Parameters
 #### ActiveX
 > The IE object to be attached to SVGraph.
@@ -12,6 +12,8 @@ Sets and retrieves the IE object that all SVGraph functions manipulates.
 This function must be called with a _valid IE object_ before calling **SVGraph_Start** whitch in turn must be called before any other SVGraph function will work.
 
 ## Example
-	; Attaching an IE object
-	Gui, Add, ActiveX, vIE, Shell.Explorer
-	SVGraph_Attach(IE)
+```AHK
+; Attaching an IE object
+Gui, Add, ActiveX, vIE, Shell.Explorer
+SVGraph_Attach(IE)
+```
