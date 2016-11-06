@@ -14,11 +14,13 @@ Deletes the **n**th "Graph" in the SVG image.
 May be change to use the "id" instead of the index in the future.
 
 ## Example
-	; Removes the plot of the sinus curve
-	Gui, Add, ActiveX, vIE, Shell.Explorer
-	SVGraph_Attach(IE)
-	SVGraph_Start()
-	SVGraph_Chart(700, 365, 40)
-	SVGraph_SetAxes(-10, 10, -1, 1)
-	SVGraph_LinePlot("x", "Math.sin(x)", "#0000FF", 200)
-	SVGraph_RemovePath(0)
+```AHK
+; Removes the plot of the sinus curve
+Gui, Add, ActiveX, vIE, Shell.Explorer
+SVGraph_Attach(IE)
+SVGraph_Start()
+SVGraph_Chart(700, 365, 40)
+SVGraph_SetAxes(-10, 10, -1, 1)
+SVGraph_LinePlot("x", "Math.sin(x)", "#0000FF", 200)
+SVGraph_RemovePath(0)
+```
