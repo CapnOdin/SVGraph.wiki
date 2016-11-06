@@ -17,10 +17,12 @@ Sets the axis labels.
 To remove a lable set the corresponding parameter to a space i.e. " ".
 
 ## Example
-	; Set labels
-	Gui, Add, ActiveX, vIE, Shell.Explorer
-	SVGraph_Attach(IE)
-	SVGraph_Start()
-	SVGraph_Chart(700, 365, 40)
-	SVGraph_SetAxes(-10, 10, -1, 1)
-	SVGraph_SetLables("X-Lable", "Y-Lable")
+```AHK
+; Set labels
+Gui, Add, ActiveX, vIE, Shell.Explorer
+SVGraph_Attach(IE)
+SVGraph_Start()
+SVGraph_Chart(700, 365, 40)
+SVGraph_SetAxes(-10, 10, -1, 1)
+SVGraph_SetLables("X-Lable", "Y-Lable")
+```
