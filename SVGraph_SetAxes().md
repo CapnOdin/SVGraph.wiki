@@ -34,29 +34,33 @@ If zero is within the range of either axis, the axes will intersect at this poin
 The axes will intersect in the middle if not for the above or if the parameter Boxed is not True.
 
 ## Example
-	; Plot Sinus from -10 to 10
-	Gui, Add, ActiveX, vIE, Shell.Explorer
-	SVGraph_Attach(IE)
-	SVGraph_Start()
-	SVGraph_Chart(700, 365, 40)
-	SVGraph_SetAxes(-10, 10, -1, 1)
-	SVGraph_LinePlot("x", "Math.sin(x)", "#0000FF", 200)
+```AHK
+; Plot Sinus from -10 to 10
+Gui, Add, ActiveX, vIE, Shell.Explorer
+SVGraph_Attach(IE)
+SVGraph_Start()
+SVGraph_Chart(700, 365, 40)
+SVGraph_SetAxes(-10, 10, -1, 1)
+SVGraph_LinePlot("x", "Math.sin(x)", "#0000FF", 200)
+```
 ![Plot Sinus Normal](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/Sin Normal.png)
-
-	; Turn the above plot on its head
-	Gui, Add, ActiveX, vIE, Shell.Explorer
-	SVGraph_Attach(IE)
-	SVGraph_Start()
-	SVGraph_Chart(700, 365, 40)
-	SVGraph_SetAxes(-10, 10, 1, -1)
-	SVGraph_LinePlot("x", "Math.sin(x)", "#0000FF", 200)
+```AHK
+; Turn the above plot on its head
+Gui, Add, ActiveX, vIE, Shell.Explorer
+SVGraph_Attach(IE)
+SVGraph_Start()
+SVGraph_Chart(700, 365, 40)
+SVGraph_SetAxes(-10, 10, 1, -1)
+SVGraph_LinePlot("x", "Math.sin(x)", "#0000FF", 200)
+```
 ![Plot Sinus On Head](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/Sin On Head.png)
-
-	; Mirror the first plot
-	Gui, Add, ActiveX, vIE, Shell.Explorer
-	SVGraph_Attach(IE)
-	SVGraph_Start()
-	SVGraph_Chart(700, 365, 40)
-	SVGraph_SetAxes(10, -10, -1, 1)
-	SVGraph_LinePlot("x", "Math.sin(x)", "#0000FF", 200)
+```AHK
+; Mirror the first plot
+Gui, Add, ActiveX, vIE, Shell.Explorer
+SVGraph_Attach(IE)
+SVGraph_Start()
+SVGraph_Chart(700, 365, 40)
+SVGraph_SetAxes(10, -10, -1, 1)
+SVGraph_LinePlot("x", "Math.sin(x)", "#0000FF", 200)
+```
 ![Plot Sinus Mirrored](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/Sin Mirrored.png)
