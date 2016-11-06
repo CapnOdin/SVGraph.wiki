@@ -9,7 +9,7 @@ Sets and retrieves the IE object that all SVGraph functions manipulates.
 > Note: if this parameter is not provided the IE object that were last supplied is returned.
 
 ## Remarks
-This must be called with a _valid IE object_ before calling **SVGraph_Start** whitch in turn must be called before any other SVGraph function will work.
+This function must be called with a _valid IE object_ before calling **SVGraph_Start** whitch in turn must be called before any other SVGraph function will work.
 
 ## Example
 	; Attaching an IE object
