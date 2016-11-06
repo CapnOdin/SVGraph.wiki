@@ -24,10 +24,12 @@ Updates the dimensions of the JS Chart object that was created by calling SVGrap
 When using the alternate margin option all of _top_, _bottom_, _left_ and _right_ must have values.
 
 ## Example
-	; Swabbing the dimensions of the Chart follow by changing the top and bottom margin.
-	Gui, Add, ActiveX, vIE, Shell.Explorer
-	SVGraph_Attach(IE)
-	SVGraph_Start()
-	SVGraph_Chart(700, 365, 40)
-	SVGraph_UpdateChart(365, 700)
-	SVGraph_UpdateChart(, , "{top: 100, left: 40, bottom: 100, right: 40}")
+```AHK
+; Swabbing the dimensions of the Chart follow by changing the top and bottom margin.
+Gui, Add, ActiveX, vIE, Shell.Explorer
+SVGraph_Attach(IE)
+SVGraph_Start()
+SVGraph_Chart(700, 365, 40)
+SVGraph_UpdateChart(365, 700)
+SVGraph_UpdateChart(, , "{top: 100, left: 40, bottom: 100, right: 40}")
+```
