@@ -1,4 +1,4 @@
-Deletes the nth "Graph" in the SVG image.
+Deletes the **n**th "Graph" in the SVG image.
 
 	SVGraph_RemovePath(index)
 
