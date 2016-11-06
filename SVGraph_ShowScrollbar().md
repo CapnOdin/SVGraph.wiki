@@ -14,9 +14,11 @@ Controls the presence of the scrollbar.
 Without the scrollbar you can't scroll in the IE object, nor will you have full control over your zoom.
 
 ## Example
-	; Hide the scrollbars
-	Gui, Add, ActiveX, vIE, Shell.Explorer
-	SVGraph_Attach(IE)
-	SVGraph_Start()
-	SVGraph_Chart(700, 365, 40)
-	SVGraph_ShowScrollbar(False)
+```AHK
+; Hide the scrollbars
+Gui, Add, ActiveX, vIE, Shell.Explorer
+SVGraph_Attach(IE)
+SVGraph_Start()
+SVGraph_Chart(700, 365, 40)
+SVGraph_ShowScrollbar(False)
+```
