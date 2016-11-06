@@ -5,7 +5,7 @@ Instructs the _IE object_ to navigate to **SVGraph.html** and waits until it has
 ## Remarks
 This function can't work prior to setting the _IE object_ using the function *SVGraph_Attach*.
 
-Since all SVGraph functions relies on the _JavaScript_ in **SVGraph.html** except **SVGraph_Attach**, no other SVGraph functions will work prior to calling **SVGraph_Start**.
+Since all SVGraph functions relies on the _JavaScript_ in **SVGraph.html**, no SVGraph functions will work prior to calling **SVGraph_Start**, except for **SVGraph_Attach**.
 
 ## Example
 	; Attaching an IE object and navigating to SVGraph.html
