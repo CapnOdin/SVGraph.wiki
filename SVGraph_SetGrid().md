@@ -41,12 +41,14 @@ Sets Ticks and Grid.
 Ticks will always have grid lines.
 
 ## Example
-	; Sets the grid lines along the x-axis to be red
-	; and to have one grid line between each pair of ticks
-	Gui, Add, ActiveX, vIE, Shell.Explorer
-	SVGraph_Attach(IE)
-	SVGraph_Start()
-	SVGraph_Chart(700, 365, 40)
-	SVGraph_SetAxes(-10, 10, -1, 1)
-	SVGraph_SetGrid("x", , 1, "#FF0000")
+```AHK
+; Sets the grid lines along the x-axis to be red
+; and to have one grid line between each pair of ticks
+Gui, Add, ActiveX, vIE, Shell.Explorer
+SVGraph_Attach(IE)
+SVGraph_Start()
+SVGraph_Chart(700, 365, 40)
+SVGraph_SetAxes(-10, 10, -1, 1)
+SVGraph_SetGrid("x", , 1, "#FF0000")
+```
 ![Grid](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/Grid.png)
