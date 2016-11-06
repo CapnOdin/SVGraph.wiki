@@ -18,8 +18,10 @@ Instantiates the JS Chart object that most other SVGraph functions manipulates.
 This function is required to have been called prior to manipulation the axes and plots.
 
 ## Example
-	; Instantiating the Chart object
-	Gui, Add, ActiveX, vIE, Shell.Explorer
-	SVGraph_Attach(IE)
-	SVGraph_Start()
-	SVGraph_Chart(Width := 700, Height := 365, Margin := 40)
+```AHK
+; Instantiating the Chart object
+Gui, Add, ActiveX, vIE, Shell.Explorer
+SVGraph_Attach(IE)
+SVGraph_Start()
+SVGraph_Chart(Width := 700, Height := 365, Margin := 40)
+```
