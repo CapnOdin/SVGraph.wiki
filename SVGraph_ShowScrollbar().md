@@ -6,9 +6,9 @@ Controls the presence of the scrollbar.
 #### Bool
 > A boolean determining the presence of the scrollbar.
 
-> To include the scrollbar set this parameter to True.
+> To include the scrollbar set this parameter to _True_.
 
-> To remove the scrollbar set this parameter to False.
+> To remove the scrollbar set this parameter to _False_.
 
 ## Remarks
 Without the scrollbar you can't scroll in the IE object, nor will you have full control over your zoom.
