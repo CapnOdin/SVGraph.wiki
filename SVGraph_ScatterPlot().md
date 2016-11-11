@@ -13,7 +13,7 @@ Draws a circle for each of a set of points.
 > The colour of the circles, supports HTML [Color Names](http://www.w3schools.com/cssref/css_colors.asp) or [Color Values](http://www.w3schools.com/cssref/css_colors_legal.asp). e.g. "lightgrey" or "#FF00FF".
 
 #### Size
-> The radius of the circles.
+> The radius of the circles, takes a number followed by an optional [Unit](http://www.w3schools.com/cssref/css_units.asp) e.g. **3** or **"5mm"**.
 
 #### Opacity
 > A value in the range [0, 1], where **0** is fully transparent and **1** is fully opaque.
