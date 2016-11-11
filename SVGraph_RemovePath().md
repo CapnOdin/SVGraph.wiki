@@ -1,6 +1,6 @@
 Deletes the **n**th "Graph" in the SVG image.
 
-	SVGraph_RemovePath(index)
+	SVGraph_RemovePath([index])
 
 ## Parameters
 #### index
