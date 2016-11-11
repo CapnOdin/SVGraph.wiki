@@ -15,7 +15,7 @@ Draws a circle for each of a set of points.
 #### Size
 > The radius of the circles, as a number followed by an optional [Unit](http://www.w3schools.com/cssref/css_units.asp) e.g. **3** or **"5mm"**.
 
-Note: If the unit is included there should be no space between the number and the unit.
+> Note: If the unit is included there should be no space between the number and the unit.
 
 #### Opacity
 > A value in the range [0, 1], where **0** is fully transparent and **1** is fully opaque.
