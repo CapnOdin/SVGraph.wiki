@@ -10,6 +10,8 @@ Deletes the **n**th "Graph" in the SVG image.
 
 > To delete the newest use the index **-1**.
 
+> Note: If left blank all "Graph" will be deleted.
+
 ## Remarks
 May be change to use the "id" instead of the index in the future.
 
