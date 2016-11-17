@@ -18,7 +18,7 @@
 * [[SVGraph_LinePlot()]]
 * [[SVGraph_ScatterPlot()]]
 
-#### Miscallenious:
+#### Miscellaneous:
 * [[SVGraph_SaveSVG()]]
 * [[SVGraph_FormatXML()]]
 * [[SVGraph_Group()]]
