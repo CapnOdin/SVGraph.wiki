@@ -13,11 +13,12 @@
 * [[SVGraph_SetAxes()]]
 * [[SVGraph_SetGrid()]]
 * [[SVGraph_SetLables()]]
+* __*[[SVGraph_MakeLegend()]]*__
 
 #### Plotting:
 * [[SVGraph_LinePlot()]]
-* [[SVGraph_ScatterPlot()]]
-* [[SVGraph_BarPlot()]]
+* __*[[SVGraph_ScatterPlot()]]*__
+* __*[[SVGraph_BarPlot()]]*__
 
 #### Miscellaneous:
 * [[SVGraph_SaveSVG()]]
