@@ -17,6 +17,7 @@
 #### Plotting:
 * [[SVGraph_LinePlot()]]
 * [[SVGraph_ScatterPlot()]]
+* [[SVGraph_BarPlot()]]
 
 #### Miscellaneous:
 * [[SVGraph_SaveSVG()]]
