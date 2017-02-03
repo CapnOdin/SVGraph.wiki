@@ -1,6 +1,6 @@
 Draws a stack of bars for each element of an array.
 
-	SVGraph_BarPlot(Data, [Colour, Width, Opacity])
+	SVGraph_BarPlot(Data [, Colour, Width, Opacity])
 
 ## Parameters
 #### Data xxx
