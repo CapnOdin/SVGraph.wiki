@@ -3,8 +3,8 @@ Draws a stack of bars for each element of an array.
 	SVGraph_BarPlot(Data [, Colour, Width, Opacity])
 
 ## Parameters
-#### Data xxx
-> A list of integer-lists, where each integer-list represent a stack of bars.
+#### Data
+> A list of integer-lists, where each integer-list represent a stack of bars. Each bar is plotted based on its index.
 
 #### Colour xxx
 > The colour of the bars, supports HTML [Color Names](http://www.w3schools.com/cssref/css_colors.asp) or [Color Values](http://www.w3schools.com/cssref/css_colors_legal.asp). e.g. "lightgrey" or "#FF00FF".
