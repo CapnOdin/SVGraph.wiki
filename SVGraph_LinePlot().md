@@ -1,6 +1,6 @@
 Draws the curve of a function over an interval.
 
-	SVGraph_LinePlot(FunX, FunY [, Colour, Resolution, Axis, Optimize])
+	SVGraph_LinePlot(FunX, FunY [, Colour, Width, Resolution, Axis, Optimize])
 
 ## Parameters
 #### FunX
@@ -13,6 +13,11 @@ Draws the curve of a function over an interval.
 
 #### Colour
 > The colour of the curve, supports HTML [Color Names](http://www.w3schools.com/cssref/css_colors.asp) or [Color Values](http://www.w3schools.com/cssref/css_colors_legal.asp). e.g. "lightgrey" or "#FF00FF".
+
+#### Width
+> The width of the line, as a number followed by an optional Unit e.g. 3 or "5mm".
+
+> Note: If the unit is included there should be no space between the number and the unit.
 
 #### Resolution
 > The number of equally spaced values from the range for which the function will be evaluated.
