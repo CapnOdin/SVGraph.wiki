@@ -12,6 +12,6 @@ Draws a legend with text followed by a colour.
 > Note: If left blank, a colour will be generated for each entry in the _Data_ parameter.
 
 ## Remarks
-To remove a previous legend call the function without parameters.
+To hide the legend call the function without parameters.
 
 ## Example
