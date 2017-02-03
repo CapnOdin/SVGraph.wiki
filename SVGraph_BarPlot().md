@@ -1,16 +1,16 @@
-Draws a circle for each of a set of points.
+Draws a stack of bars for each element of an array.
 
 	SVGraph_BarPlot(Data, [Colour, Width, Opacity])
 
 ## Parameters
-#### Data
-> A list of the x-coordinates to be plotted in pairs with the y-coordinates from _LstY_.
+#### Data xxx
+> A list of integer-lists, where each integer-list represent a stack of bars.
 
-#### Colour
-> The colour of the circles, supports HTML [Color Names](http://www.w3schools.com/cssref/css_colors.asp) or [Color Values](http://www.w3schools.com/cssref/css_colors_legal.asp). e.g. "lightgrey" or "#FF00FF".
+#### Colour xxx
+> The colour of the bars, supports HTML [Color Names](http://www.w3schools.com/cssref/css_colors.asp) or [Color Values](http://www.w3schools.com/cssref/css_colors_legal.asp). e.g. "lightgrey" or "#FF00FF".
 
 #### Width
-> The radius of the circles, as a number followed by an optional [Unit](http://www.w3schools.com/cssref/css_units.asp) e.g. **3** or **"5mm"**.
+> The width of the bars, as a number followed by an optional [Unit](http://www.w3schools.com/cssref/css_units.asp) e.g. **3** or **"5mm"**.
 
 #### Opacity
 > A value in the range [0, 1], where **0** is fully transparent and **1** is fully opaque.
