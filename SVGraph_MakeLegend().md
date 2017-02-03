@@ -12,6 +12,6 @@ Draws a legend with text followed by a colour.
 > Note: If given a number it will generate that amount of colours.
 
 ## Remarks
-.
+To remove a previous legend call the function without parameters.
 
 ## Example
