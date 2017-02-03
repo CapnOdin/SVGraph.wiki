@@ -21,6 +21,5 @@ Draws a curve extrapolated from a set of points.
 > A boolean determining whether or not to scale the axes to LstX and LstY.
 
 ## Remarks
-Extremum and edge conservation is done by detecting local maxima, minima and areas in which the function is undefined or outside the x and y-axis, in these areas the resolution is increased by a factor of 10.
 
 ## Example
