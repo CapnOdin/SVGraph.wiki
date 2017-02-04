@@ -14,6 +14,8 @@ Draws a legend with text followed by a colour.
 ## Remarks
 To hide the legend call the function without parameters.
 
+The legend is draggable.
+
 ## Example
 ```AHK
 ; Constructing Legend
