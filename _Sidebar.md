@@ -13,7 +13,7 @@
 * [[SVGraph_SetAxes()]]
 * [[SVGraph_SetGrid()]]
 * [[SVGraph_SetLables()]]
-* __*[[SVGraph_MakeLegend()]]*__
+* [[SVGraph_MakeLegend()]]
 
 #### Plotting:
 * [[SVGraph_LinePlot()]]
