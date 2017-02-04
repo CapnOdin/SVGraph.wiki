@@ -15,3 +15,9 @@ Draws a legend with text followed by a colour.
 To hide the legend call the function without parameters.
 
 ## Example
+```AHK
+; Constructing Legend
+SVGraph_Chart(width := 100, height := 100, margin := 40)
+SVGraph_MakeLegend(["A","B","C"],["#ff0000","#00ff00","#0000ff"])
+```
+![Plot along the x-axis](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/Legend1.png)
