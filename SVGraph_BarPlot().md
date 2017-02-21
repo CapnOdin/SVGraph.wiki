@@ -40,7 +40,7 @@ SVGraph_BarPlot([[20],[40],[80],[40],[20]], , 20, "y")
 SVGraph_Chart(width := 960, height := 500, margin := 40)
 SVGraph_SetAxes(xmin := 0, xmax := 30, ymin := -10, ymax := 15)
 Bars := []
-Loop 30 {
+Loop 29 {
 	val := A_Index < 16 ? A_Index - 6 : 24 - A_Index
 	Bars.Push([val, val/2])
 }
