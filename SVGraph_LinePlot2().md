@@ -1,6 +1,6 @@
 Draws a curve extrapolated from a set of points.
 
-	SVGraph_LinePlot2(LstX, LstY [, Colour, Width, ScaleAxes])
+	SVGraph_LinePlot2(LstX, LstY [, Colour, Width, ScaleAxes, Curve])
 
 ## Parameters
 #### LstX
@@ -19,6 +19,22 @@ Draws a curve extrapolated from a set of points.
 
 #### ScaleAxes
 > A boolean determining whether or not to scale the axes to LstX and LstY.
+
+#### Curve
+> A string determining the type of curve to draw, the valid values can be found in the list below.
+* "Ba"  : Basis
+* "Bu"  : Bundle
+* "Car" : Cardinal
+* "Cat" : CatmullRom
+* "L"   : Linear
+* "MX"  : MonotoneX
+* "MY"  : MonotoneY
+* "N"   : Natural
+* "S"   : Step
+* "SA"  : StepAfter
+* "SB"  : StepBefore
+
+![Legend](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/LegendedCurves.png)
 
 ## Remarks
 
