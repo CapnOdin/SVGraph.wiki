@@ -32,5 +32,5 @@ Draws a circle for each of a set of points.
 .
 
 ## Example
-Scatter plot generated using **ScatterImage()** function in **SVGraph test.ahk**.
+Scatter plot generated using the function **ScatterImage()** in **SVGraph test.ahk**.
 ![AHK scatter plot](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/Scatter Plot AHK.png)
