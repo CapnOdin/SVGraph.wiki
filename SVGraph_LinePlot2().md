@@ -14,8 +14,8 @@ Draws a curve extrapolated from a set of points.
 
 #### Width
 > The width of the line, as a number followed by an optional Unit e.g. 3 or "5mm".
-
-> Note: If the unit is included there should be no space between the number and the unit.
+> 
+> *Note*: If the unit is included there should be no space between the number and the unit.
 
 #### ScaleAxes
 > A boolean determining whether or not to scale the axes to LstX and LstY.
