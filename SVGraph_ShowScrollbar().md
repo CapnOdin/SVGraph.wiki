@@ -5,9 +5,9 @@ Controls the presence of the scrollbar.
 ## Parameters
 #### Bool
 > A boolean determining the presence of the scrollbar.
-
+> 
 > To include the scrollbar set this parameter to _True_.
-
+> 
 > To remove the scrollbar set this parameter to _False_.
 
 ## Remarks
