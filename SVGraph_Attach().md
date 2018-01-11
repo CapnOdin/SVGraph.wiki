@@ -6,7 +6,7 @@ SVGraph_Attach([ActiveX])
 #### ActiveX
 > The IE object to be attached to SVGraph.
 > 
-> *Note:* if this parameter is not provided the IE object that were last supplied is returned.
+> *Note*: if this parameter is not provided the IE object that were last supplied is returned.
 
 ## Remarks
 This function must be called with a _valid IE object_ before calling **SVGraph_Start** whitch in turn must be called before any other SVGraph function will work.
