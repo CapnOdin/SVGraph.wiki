@@ -5,37 +5,37 @@ Sets Ticks and Grid.
 ## Parameters
 #### xory
 > A string determining along which axis to set the grid.
-
+> 
 > To set along the x-axis use "x" for the y-axis used "y".
-
-> Note: If left blank the grid will be set along both axes.
+> 
+> *Note*: If left blank the grid will be set along both axes.
 
 #### Major
 > An approximate number of ticks.
-
+> 
 > Alternatively: To set specific ticks, this parameter can be set to a string formatted as an array. e.g. "[-5,0,5]" will result in tree ticks.
-
-> Note: If left blank the value will remain unchanged.
+> 
+> *Note*: If left blank the value will remain unchanged.
 
 #### Minor
 > The number of grid lines between each pair of ticks.
-
-> Note: If left blank the value will remain unchanged.
+> 
+> *Note*: If left blank the value will remain unchanged.
 
 #### Colour
 > The colour of the grid lines, supports HTML [Color Names](http://www.w3schools.com/cssref/css_colors.asp) or [Color Values](http://www.w3schools.com/cssref/css_colors_legal.asp). e.g. "lightgrey" or "#FF00FF".
-
-> Note: If left blank the value will remain unchanged.
+> 
+> *Note*: If left blank the value will remain unchanged.
 
 #### DashArray
 > A comma separated string that determines the look of the grid lines. 
-
-> * *"0"*: !["0"](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/DashArray - 0.png)
-* *"5"*: !["5"](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/DashArray - 5.png)
-* *"5,1"*: !["5,1"](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/DashArray - 5,1.png)
-* *"5,1,5"*: !["5,1,5"](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/DashArray - 5,1,5.png)
-
-> Note: If left blank the value will remain unchanged.
+> 
+> * *"0"*: !["0"](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/DashArray%20-%200.png)
+> * *"5"*: !["5"](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/DashArray%20-%205.png)
+> * *"5,1"*: !["5,1"](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/DashArray%20-%205,1.png)
+> * *"5,1,5"*: !["5,1,5"](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/DashArray%20-%205,1,5.png)
+> 
+> *Note*: If left blank the value will remain unchanged.
 
 ## Remarks
 Ticks will always have grid lines.
