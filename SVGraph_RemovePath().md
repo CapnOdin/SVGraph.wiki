@@ -5,12 +5,12 @@ Deletes the **n**th "Graph" in the SVG image.
 ## Parameters
 #### index
 > The index of the "Graph" to be deleted.
-
+> 
 > To delete the oldest use the index  **0**.
-
+> 
 > To delete the newest use the index **-1**.
-
-> Note: If left blank all "Graph" will be deleted.
+> 
+> *Note*: If left blank all "Graph"s will be deleted.
 
 ## Remarks
 May be change to use the "id" instead of the index in the future.
