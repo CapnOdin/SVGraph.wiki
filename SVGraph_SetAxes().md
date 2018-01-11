@@ -6,27 +6,27 @@ Sets the ranges of the axes.
 #### xmin
 > The left most value of the x-axis.
 > 
-> *Note:* If left blank the value will remain unchanged.
+> *Note*: If left blank the value will remain unchanged.
 
 #### xmax
 > The right most value of the x-axis.
 > 
-> *Note:* If left blank the value will remain unchanged.
+> *Note*: If left blank the value will remain unchanged.
 
 #### ymin
 > The left most value of the y-axis.
 > 
-> *Note:* If left blank the value will remain unchanged.
+> *Note*: If left blank the value will remain unchanged.
 
 #### ymax
 > The right most value of the y-axis.
 > 
-> *Note:* If left blank the value will remain unchanged.
+> *Note*: If left blank the value will remain unchanged.
 
 #### Boxed
 > A boolean determining whether or not to force the axes to intersect in the bottom left corner.
 > 
-> *Note:* If left blank the value will remain unchanged.
+> *Note*: If left blank the value will remain unchanged.
 
 ## Remarks
 If zero is within the range of either axis, the axes will intersect at this point.
