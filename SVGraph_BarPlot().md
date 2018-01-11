@@ -11,8 +11,8 @@ Draws a stack of bars for each element of an array.
 
 #### Width
 > The width of the bars, as a number followed by an optional [Unit](http://www.w3schools.com/cssref/css_units.asp) e.g. **3** or **"5mm"**.
-
-> Note: If the unit is included there should be no space between the number and the unit.
+> 
+> *Note*: If the unit is included there should be no space between the number and the unit.
 
 #### Opacity
 > A value in the range [0, 1], where **0** is fully transparent and **1** is fully opaque.
@@ -27,14 +27,14 @@ SVGraph_Chart(width := 400, height := 475, margin := 40)
 SVGraph_SetAxes(xmin := 0, xmax := 6, ymin := 0, ymax := 100)
 SVGraph_BarPlot([[20],[40],[80],[40],[20]], , 20, "x")
 ```
-![Plot along the x-axis](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/BarPlot Simple x.png)
+![Plot along the x-axis](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/BarPlot%20Simple%20x.png)
 ```AHK
 ; Simple bar plot along the y-axis
 SVGraph_Chart(width := 475, height := 400, margin := 40)
 SVGraph_SetAxes(xmin := 0, xmax := 100, ymin := 0, ymax := 6)
 SVGraph_BarPlot([[20],[40],[80],[40],[20]], , 20, "y")
 ```
-![Plot along the y-axis](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/BarPlot Simple y.png)
+![Plot along the y-axis](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/BarPlot%20Simple%20y.png)
 ```AHK
 ; A staked bar plot
 SVGraph_Chart(width := 960, height := 500, margin := 40)
@@ -46,7 +46,7 @@ Loop 29 {
 }
 SVGraph_BarPlot(Bars, , 20)
 ```
-![BarPlot X](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/BarPlot X.png)
+![BarPlot X](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/BarPlot%20X.png)
 ```AHK
 ; Bar plot of the composition of glass
 SVGraph_Chart(width := 960, height := 500, margin := 40)
@@ -64,4 +64,4 @@ SVGraph_BarPlot([[13.64,4.49,1.10,71.78,0.06,8.75,0.00,0.00]
 				,[14.04,3.58,1.37,72.08,0.56,8.30,0.00,0.00]
 				,[13.00,3.60,1.36,72.99,0.57,8.40,0.00,0.11]], , 20)
 ```
-![BarPlot Glass.png](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/BarPlot Glass.png)
+![BarPlot Glass.png](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/BarPlot%20Glass.png)
