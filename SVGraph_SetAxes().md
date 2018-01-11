@@ -43,7 +43,7 @@ SVGraph_Chart(700, 365, 40)
 SVGraph_SetAxes(-10, 10, -1, 1)
 SVGraph_LinePlot("x", "Math.sin(x)", "#0000FF", 200)
 ```
-![Plot Sinus Normal](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/Sin Normal.png)
+![Plot Sinus Normal](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/Sin%20Normal.png)
 ```AHK
 ; Turn the above plot on its head
 Gui, Add, ActiveX, vIE, Shell.Explorer
@@ -53,7 +53,7 @@ SVGraph_Chart(700, 365, 40)
 SVGraph_SetAxes(-10, 10, 1, -1)
 SVGraph_LinePlot("x", "Math.sin(x)", "#0000FF", 200)
 ```
-![Plot Sinus On Head](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/Sin On Head.png)
+![Plot Sinus On Head](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/Sin%20On%20Head.png)
 ```AHK
 ; Mirror the first plot
 Gui, Add, ActiveX, vIE, Shell.Explorer
@@ -63,4 +63,4 @@ SVGraph_Chart(700, 365, 40)
 SVGraph_SetAxes(10, -10, -1, 1)
 SVGraph_LinePlot("x", "Math.sin(x)", "#0000FF", 200)
 ```
-![Plot Sinus Mirrored](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/Sin Mirrored.png)
+![Plot Sinus Mirrored](https://github.com/CapnOdin/SVGraph/blob/master/Documentation/img/Sin%20Mirrored.png)
