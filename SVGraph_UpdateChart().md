@@ -11,7 +11,7 @@ Updates the dimensions of the JS Chart object that was created by calling SVGrap
 #### Height
 > The height of the SVG element in pixels.
 > 
-> *Note:* If left blank the value will remain unchanged.
+> *Note*: If left blank the value will remain unchanged.
 
 #### Margin
 > The margin of the SVG element in pixels.
