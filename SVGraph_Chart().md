@@ -12,7 +12,7 @@ Instantiates the JS Chart object that most other SVGraph functions manipulates.
 #### Margin
 > The margin of the SVG element in pixels.
 > 
-> *Note:* To set the margin at the _top_, _bottom_, _right_ and _left_ independently see *SVGraph_UpdateChart*.
+> *Note*: To set the margin at the _top_, _bottom_, _right_ and _left_ independently see *SVGraph_UpdateChart*.
 
 ## Remarks
 This function is required to have been called prior to manipulation the axes and plots.
