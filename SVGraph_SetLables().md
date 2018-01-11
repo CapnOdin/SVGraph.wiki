@@ -5,13 +5,13 @@ Sets the axis labels.
 ## Parameters
 #### xLable
 > A string that will become the lable of the x-axis.
-
-> Note: If left blank the value will remain unchanged.
+> 
+> *Note*: If left blank the value will remain unchanged.
 
 #### yLable
 > A string that will become the lable of the y-axis.
-
-> Note: If left blank the value will remain unchanged.
+> 
+> *Note*: If left blank the value will remain unchanged.
 
 ## Remarks
 To remove a lable set the corresponding parameter to a space i.e. " ".
