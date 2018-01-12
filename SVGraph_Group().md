@@ -10,4 +10,4 @@ Used to group plots together.
 This function is not yet meant to be used by anyone, but it was needed to make ScatterImages deletable.
 
 ## Example
-See [SVGraph test.ahk](https://github.com/CapnOdin/SVGraph/blob/master/SVGraph test.ahk).
+See [SVGraph test.ahk](https://github.com/CapnOdin/SVGraph/blob/master/SVGraph%20test.ahk).
